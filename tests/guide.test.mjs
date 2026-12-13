@@ -443,6 +443,51 @@ test("Soul Tree snapshot resolves prerequisite paths and plans rank costs", asyn
     "WEBP",
   );
 });
+test("Updated Soul Tree paths include crafting phases and new unlocks", async () => {
+  const snapshot = await (await fetch(base + "/soul-tree.json")).json();
+  const nodes = validateTree(snapshot.entries);
+  const cases = [
+    ["dao_recollection", { comprehension_rate: 2 }],
+    ["auto_breakdown", { auto_combat: 1 }],
+    [
+      "bountiful_hands",
+      { search_time: 1, lucky_wanderer: 1, herbalists_eye: 1 },
+    ],
+    ["phase_clean_grade", { phase_steady_rhythm: 1, phase_nothing_wasted: 1 }],
+    ["phase_sure_hands", { phase_steady_rhythm: 1, phase_lessons_in_ash: 1 }],
+    ["phase_last_touch", { phase_steady_rhythm: 1, phase_finishers_calm: 1 }],
+    [
+      "retain_bloodline_density_pct",
+      {
+        origin_choices: 1,
+        adaptive_blood: 3,
+        retain_bloodline: 1,
+        retain_bloodline_density: 5,
+      },
+    ],
+  ];
+  for (const [id, prerequisites] of cases) {
+    const node = nodes.get(id);
+    assert.ok(node, `Missing node: ${id}`);
+    assert.ok(missingPrerequisites(node, {}, nodes).length > 0);
+    const plan = { ...prerequisites, [id]: 1 };
+    validatePlan(plan, nodes);
+    assert.equal(
+      planCost(plan, nodes),
+      Object.entries(plan).reduce(
+        (sum, [nodeId, rank]) =>
+          sum +
+          Array.from({ length: rank }, (_, index) =>
+            nextCost(nodes.get(nodeId), index),
+          ).reduce((a, b) => a + b, 0),
+        0,
+      ),
+    );
+    assert.equal((await fetch(base + node.localImage)).status, 200);
+  }
+  assert.match(nodes.get("craft_insight").description, /Knowledge/);
+  assert.match(nodes.get("start_mastery").description, /20 crafting levels/);
+});
 test("Soul Tree scale fits the available width", () => {
   assert.equal(fitTreeScale(600, 1500), 0.4);
   assert.equal(fitTreeScale(2000, 1500), 4 / 3);

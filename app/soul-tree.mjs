@@ -125,6 +125,7 @@ export async function initSoulTree() {
       rows: [
         ["mastery", "memory"],
         ["workshop"],
+        ["phases"],
       ],
       colGap: 46,
       rowGap: 52,
@@ -622,9 +623,7 @@ export async function initSoulTree() {
           const parentRow = parentNode?.row ?? parentNode?.tier ?? 0;
           const childRow = node.row ?? node.tier;
           if (
-            (req.nodeId.startsWith("keep_region_") ||
-              req.nodeId.startsWith("region_keep_")) &&
-            node.branch === "homeland" &&
+            parentNode.branch === node.branch &&
             childRow === parentRow &&
             Math.abs(startX - endX) > 1
           ) {

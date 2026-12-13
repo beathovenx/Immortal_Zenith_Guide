@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-26T14:42:05.173Z",
+  "fetchedAt": "2026-12-13T07:35:34.200Z",
   "source": "https://api.immortalzenith.com/api/v1/public/wiki/soultree",
   "entries": [
     {
@@ -17,6 +17,11 @@
       "row": 0,
       "baseCost": 20,
       "costStep": 8,
+      "price": {
+        "base": 20,
+        "step": 8,
+        "mult": 1
+      },
       "localImage": "/assets/soul-tree/flowing_meridians.3e9b5a87.webp"
     },
     {
@@ -40,6 +45,11 @@
       "row": 1,
       "baseCost": 177,
       "costStep": 110,
+      "price": {
+        "base": 104,
+        "step": 65,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/deep_reservoir.ea310e01.webp"
     },
     {
@@ -63,6 +73,11 @@
       "row": 1,
       "baseCost": 99,
       "costStep": 54,
+      "price": {
+        "base": 58,
+        "step": 32,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/long_years.d6aa3c6e.webp"
     },
     {
@@ -86,6 +101,11 @@
       "row": 1,
       "baseCost": 199,
       "costStep": 133,
+      "price": {
+        "base": 117,
+        "step": 78,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/stable_core.547d6385.webp"
     },
     {
@@ -109,6 +129,11 @@
       "row": 2,
       "baseCost": 263,
       "costStep": 168,
+      "price": {
+        "base": 91,
+        "step": 58,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/unhurried_dao.214cffdf.webp"
     },
     {
@@ -132,6 +157,11 @@
       "row": 2,
       "baseCost": 301,
       "costStep": 225,
+      "price": {
+        "base": 104,
+        "step": 78,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/tribulation_memory.1358bf50.webp"
     },
     {
@@ -155,6 +185,11 @@
       "row": 3,
       "baseCost": 447,
       "costStep": 285,
+      "price": {
+        "base": 91,
+        "step": 58,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/demonic_communion.c7a21e25.webp"
     },
     {
@@ -178,6 +213,11 @@
       "row": 3,
       "baseCost": 319,
       "costStep": 256,
+      "price": {
+        "base": 65,
+        "step": 52,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/moral_anchor.300a244b.webp"
     },
     {
@@ -203,6 +243,11 @@
       "row": 3,
       "baseCost": 192,
       "costStep": 98,
+      "price": {
+        "base": 39,
+        "step": 20,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/enduring_vitality.7fd3ae26.webp"
     },
     {
@@ -228,6 +273,11 @@
       "row": 4,
       "baseCost": 192,
       "costStep": 98,
+      "price": {
+        "base": 39,
+        "step": 20,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/endless_breath.25d32593.webp"
     },
     {
@@ -253,6 +303,11 @@
       "row": 5,
       "baseCost": 192,
       "costStep": 98,
+      "price": {
+        "base": 39,
+        "step": 20,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/tireless_sinew.1f8a85e8.webp"
     },
     {
@@ -270,6 +325,37 @@
       "row": 0,
       "baseCost": 20,
       "costStep": 8,
+      "price": {
+        "base": 20,
+        "step": 8,
+        "mult": 1
+      },
+      "localImage": "/assets/soul-tree/enlightened_heart.03d4a5a9.webp"
+    },
+    {
+      "id": "dao_recollection",
+      "tree": "cultivation",
+      "branch": "insight",
+      "name": "Dao Recollection",
+      "description": "Skip a day's Dao trial attempt and claim 50% of your best run's reward instead.",
+      "tier": 1,
+      "col": 2,
+      "maxRanks": 1,
+      "prereqs": [
+        {
+          "nodeId": "comprehension_rate",
+          "ranks": 2
+        }
+      ],
+      "bonus": "trial_skip_pct",
+      "value": 50,
+      "image": "/trees/enlightened_heart.png",
+      "row": 0,
+      "baseCost": 442,
+      "price": {
+        "base": 260,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/enlightened_heart.03d4a5a9.webp"
     },
     {
@@ -292,6 +378,10 @@
       "image": "/trees/echo_of_the_soul.png",
       "row": 1,
       "baseCost": 54,
+      "price": {
+        "base": 32,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/echo_of_the_soul.76635580.webp"
     },
     {
@@ -314,6 +404,10 @@
       "image": "/trees/echo_of_the_mind.png",
       "row": 1,
       "baseCost": 54,
+      "price": {
+        "base": 32,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/echo_of_the_mind.d8241af5.webp"
     },
     {
@@ -336,6 +430,10 @@
       "image": "/trees/echo_of_the_body.png",
       "row": 1,
       "baseCost": 54,
+      "price": {
+        "base": 32,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/echo_of_the_body.c0c08f33.webp"
     },
     {
@@ -359,6 +457,10 @@
       "image": "/trees/remnant_soul_memory.png",
       "row": 2,
       "baseCost": 133,
+      "price": {
+        "base": 46,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/remnant_soul_memory.db2b1619.webp"
     },
     {
@@ -382,6 +484,10 @@
       "image": "/trees/remnant_mind_memory.png",
       "row": 2,
       "baseCost": 133,
+      "price": {
+        "base": 46,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/remnant_mind_memory.d0d2ab64.webp"
     },
     {
@@ -405,6 +511,10 @@
       "image": "/trees/remnant_muscle_memory.png",
       "row": 2,
       "baseCost": 133,
+      "price": {
+        "base": 46,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/remnant_muscle_memory.7fa0c7b1.webp"
     },
     {
@@ -428,6 +538,10 @@
       "image": "/trees/residual_soul_memory.png",
       "row": 3,
       "baseCost": 354,
+      "price": {
+        "base": 72,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/residual_soul_memory.d2de594e.webp"
     },
     {
@@ -451,6 +565,10 @@
       "image": "/trees/residual_mind_memory.png",
       "row": 3,
       "baseCost": 354,
+      "price": {
+        "base": 72,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/residual_mind_memory.228a76d6.webp"
     },
     {
@@ -474,6 +592,10 @@
       "image": "/trees/residual_muscle_memory.png",
       "row": 3,
       "baseCost": 354,
+      "price": {
+        "base": 72,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/residual_muscle_memory.dba0a256.webp"
     },
     {
@@ -497,6 +619,10 @@
       "image": "/trees/deep_soul_memory.png",
       "row": 4,
       "baseCost": 977,
+      "price": {
+        "base": 117,
+        "mult": 8.352099999999998
+      },
       "localImage": "/assets/soul-tree/deep_soul_memory.ad3af2bb.webp"
     },
     {
@@ -520,6 +646,10 @@
       "image": "/trees/deep_mind_memory.png",
       "row": 4,
       "baseCost": 977,
+      "price": {
+        "base": 117,
+        "mult": 8.352099999999998
+      },
       "localImage": "/assets/soul-tree/deep_mind_memory.1e84e3a1.webp"
     },
     {
@@ -543,6 +673,10 @@
       "image": "/trees/deep_muscle_memory.png",
       "row": 4,
       "baseCost": 977,
+      "price": {
+        "base": 117,
+        "mult": 8.352099999999998
+      },
       "localImage": "/assets/soul-tree/deep_muscle_memory.1aa79259.webp"
     },
     {
@@ -567,6 +701,11 @@
       "row": 5,
       "baseCost": 1107,
       "costStep": 554,
+      "price": {
+        "base": 78,
+        "step": 39,
+        "mult": 14.198569999999997
+      },
       "localImage": "/assets/soul-tree/boundless_soul_insight.75da69e8.webp"
     },
     {
@@ -591,6 +730,11 @@
       "row": 5,
       "baseCost": 1107,
       "costStep": 554,
+      "price": {
+        "base": 78,
+        "step": 39,
+        "mult": 14.198569999999997
+      },
       "localImage": "/assets/soul-tree/boundless_mind_insight.a99598ad.webp"
     },
     {
@@ -615,6 +759,11 @@
       "row": 5,
       "baseCost": 1107,
       "costStep": 554,
+      "price": {
+        "base": 78,
+        "step": 39,
+        "mult": 14.198569999999997
+      },
       "localImage": "/assets/soul-tree/boundless_body_insight.c79a47c0.webp"
     },
     {
@@ -632,6 +781,11 @@
       "row": 0,
       "baseCost": 32,
       "costStep": 16,
+      "price": {
+        "base": 32,
+        "step": 16,
+        "mult": 1
+      },
       "localImage": "/assets/soul-tree/many_roads.59164f72.webp"
     },
     {
@@ -655,6 +809,11 @@
       "row": 1,
       "baseCost": 243,
       "costStep": 199,
+      "price": {
+        "base": 143,
+        "step": 117,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/adaptive_blood.9cb2bd16.webp"
     },
     {
@@ -677,6 +836,10 @@
       "image": "/trees/rooted_foundation.png",
       "row": 1,
       "baseCost": 111,
+      "price": {
+        "base": 65,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/rooted_foundation.b1309b66.webp"
     },
     {
@@ -700,6 +863,11 @@
       "row": 1,
       "baseCost": 243,
       "costStep": 199,
+      "price": {
+        "base": 143,
+        "step": 117,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/malleable_physique.767bf8e6.webp"
     },
     {
@@ -722,6 +890,10 @@
       "image": "/trees/tempered_rebirth.png",
       "row": 2,
       "baseCost": 413,
+      "price": {
+        "base": 143,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/tempered_rebirth.391887ec.webp"
     },
     {
@@ -743,6 +915,10 @@
       "image": "/trees/bloodline_memory.png",
       "row": 3,
       "baseCost": 1661,
+      "price": {
+        "base": 338,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/bloodline_memory.4672247b.webp"
     },
     {
@@ -765,6 +941,10 @@
       "image": "/trees/soulforged_start.png",
       "row": 3,
       "baseCost": 1277,
+      "price": {
+        "base": 260,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/soulforged_start.8cce9254.webp"
     },
     {
@@ -786,6 +966,10 @@
       "image": "/trees/physique_memory.png",
       "row": 3,
       "baseCost": 1661,
+      "price": {
+        "base": 338,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/physique_memory.f0cca132.webp"
     },
     {
@@ -823,6 +1007,11 @@
       ],
       "baseCost": 1303,
       "costStep": 1036,
+      "price": {
+        "base": 156,
+        "step": 124,
+        "mult": 8.352099999999998
+      },
       "localImage": "/assets/soul-tree/unbroken_meridians.25d568d0.webp"
     },
     {
@@ -852,7 +1041,123 @@
       "image": "/trees/treasured_inheritance.png",
       "row": 4,
       "baseCost": 3474,
+      "price": {
+        "base": 416,
+        "mult": 8.352099999999998
+      },
       "localImage": "/assets/soul-tree/treasured_inheritance.7749a136.webp"
+    },
+    {
+      "id": "retain_bloodline_density",
+      "tree": "cultivation",
+      "branch": "rebirth",
+      "name": "Bloodline Density Memory",
+      "description": "A kept bloodline keeps up to 50 of its density through rebirth, per rank (250 at five). Only what it had is kept.",
+      "tier": 5,
+      "col": 0,
+      "maxRanks": 5,
+      "prereqs": [
+        {
+          "nodeId": "retain_bloodline",
+          "ranks": 1
+        }
+      ],
+      "bonus": "retain_bloodline_density",
+      "value": 50,
+      "image": "/trees/bloodline_memory.png",
+      "row": 5,
+      "baseCost": 2769,
+      "costStep": 1846,
+      "price": {
+        "base": 195,
+        "step": 130,
+        "mult": 14.198569999999997
+      },
+      "localImage": "/assets/soul-tree/bloodline_memory.4672247b.webp"
+    },
+    {
+      "id": "retain_physique_density",
+      "tree": "cultivation",
+      "branch": "rebirth",
+      "name": "Physique Density Memory",
+      "description": "A kept physique keeps up to 50 of its density through rebirth, per rank (250 at five). Only what it had is kept.",
+      "tier": 5,
+      "col": 2,
+      "maxRanks": 5,
+      "prereqs": [
+        {
+          "nodeId": "retain_physique",
+          "ranks": 1
+        }
+      ],
+      "bonus": "retain_physique_density",
+      "value": 50,
+      "image": "/trees/physique_memory.png",
+      "row": 5,
+      "baseCost": 2769,
+      "costStep": 1846,
+      "price": {
+        "base": 195,
+        "step": 130,
+        "mult": 14.198569999999997
+      },
+      "localImage": "/assets/soul-tree/physique_memory.f0cca132.webp"
+    },
+    {
+      "id": "retain_bloodline_density_pct",
+      "tree": "cultivation",
+      "branch": "rebirth",
+      "name": "Deep Bloodline Density Memory",
+      "description": "A kept bloodline also keeps 3.33% of its density above 250 through rebirth, per rank (a third at ten). A Perfected bloodline with both nodes full returns at 500.",
+      "tier": 6,
+      "col": 0,
+      "maxRanks": 10,
+      "prereqs": [
+        {
+          "nodeId": "retain_bloodline_density",
+          "ranks": 5
+        }
+      ],
+      "bonus": "retain_bloodline_density_pct",
+      "value": 3.3333,
+      "image": "/trees/bloodline_memory.png",
+      "row": 6,
+      "baseCost": 6276,
+      "costStep": 3765,
+      "price": {
+        "base": 260,
+        "step": 156,
+        "mult": 24.137568999999992
+      },
+      "localImage": "/assets/soul-tree/bloodline_memory.4672247b.webp"
+    },
+    {
+      "id": "retain_physique_density_pct",
+      "tree": "cultivation",
+      "branch": "rebirth",
+      "name": "Deep Physique Density Memory",
+      "description": "A kept physique also keeps 3.33% of its density above 250 through rebirth, per rank (a third at ten). A Perfected physique with both nodes full returns at 500.",
+      "tier": 6,
+      "col": 2,
+      "maxRanks": 10,
+      "prereqs": [
+        {
+          "nodeId": "retain_physique_density",
+          "ranks": 5
+        }
+      ],
+      "bonus": "retain_physique_density_pct",
+      "value": 3.3333,
+      "image": "/trees/physique_memory.png",
+      "row": 6,
+      "baseCost": 6276,
+      "costStep": 3765,
+      "price": {
+        "base": 260,
+        "step": 156,
+        "mult": 24.137568999999992
+      },
+      "localImage": "/assets/soul-tree/physique_memory.f0cca132.webp"
     },
     {
       "id": "iron_will",
@@ -869,6 +1174,11 @@
       "row": 0,
       "baseCost": 65,
       "costStep": 52,
+      "price": {
+        "base": 65,
+        "step": 52,
+        "mult": 1
+      },
       "localImage": "/assets/soul-tree/iron_will.9cb53148.webp"
     },
     {
@@ -892,6 +1202,11 @@
       "row": 1,
       "baseCost": 111,
       "costStep": 66,
+      "price": {
+        "base": 65,
+        "step": 39,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/opening_strike.3021417f.webp"
     },
     {
@@ -915,6 +1230,11 @@
       "row": 1,
       "baseCost": 187,
       "costStep": 143,
+      "price": {
+        "base": 110,
+        "step": 84,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/momentum_of_ages.b0adb259.webp"
     },
     {
@@ -937,6 +1257,10 @@
       "image": "/trees/perfect_edge.png",
       "row": 1,
       "baseCost": 265,
+      "price": {
+        "base": 156,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/perfect_edge.96fe1407.webp"
     },
     {
@@ -960,6 +1284,11 @@
       "row": 2,
       "baseCost": 301,
       "costStep": 187,
+      "price": {
+        "base": 104,
+        "step": 65,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/boss_slayer.db2de450.webp"
     },
     {
@@ -982,6 +1311,10 @@
       "image": "/trees/transcendent_edge.png",
       "row": 2,
       "baseCost": 977,
+      "price": {
+        "base": 338,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/transcendent_edge.87da5d89.webp"
     },
     {
@@ -1005,6 +1338,11 @@
       "row": 3,
       "baseCost": 511,
       "costStep": 383,
+      "price": {
+        "base": 104,
+        "step": 78,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/tower_memory.4127dc94.webp"
     },
     {
@@ -1028,6 +1366,11 @@
       "row": 3,
       "baseCost": 766,
       "costStep": 767,
+      "price": {
+        "base": 156,
+        "step": 156,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/bounty_instinct.b56c277e.webp"
     },
     {
@@ -1051,6 +1394,11 @@
       "row": 4,
       "baseCost": 1629,
       "costStep": 1085,
+      "price": {
+        "base": 195,
+        "step": 130,
+        "mult": 8.352099999999998
+      },
       "localImage": "/assets/soul-tree/dangerous_bounty.d754970c.webp"
     },
     {
@@ -1066,6 +1414,10 @@
       "image": "/trees/tireless_fist.png",
       "row": 0,
       "baseCost": 91,
+      "price": {
+        "base": 91,
+        "mult": 1
+      },
       "localImage": "/assets/soul-tree/tireless_fist.7f88870b.webp"
     },
     {
@@ -1089,6 +1441,11 @@
       "row": 1,
       "baseCost": 155,
       "costStep": 110,
+      "price": {
+        "base": 91,
+        "step": 65,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/beast_lore.d59bafaf.webp"
     },
     {
@@ -1112,6 +1469,11 @@
       "row": 1,
       "baseCost": 133,
       "costStep": 88,
+      "price": {
+        "base": 78,
+        "step": 52,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/guardian_bond.79e9a402.webp"
     },
     {
@@ -1135,6 +1497,11 @@
       "row": 1,
       "baseCost": 177,
       "costStep": 132,
+      "price": {
+        "base": 104,
+        "step": 78,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/beast_lore.d59bafaf.webp"
     },
     {
@@ -1156,7 +1523,37 @@
       "image": "/trees/hunter_of_the_possessed.png",
       "row": 2,
       "baseCost": 564,
+      "price": {
+        "base": 195,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/hunter_of_the_possessed.995db36e.webp"
+    },
+    {
+      "id": "auto_breakdown",
+      "tree": "combat",
+      "branch": "hunt",
+      "name": "Scrapper's Instinct",
+      "description": "Unlock Auto-Breakdown: gear from fights and exploring at or below a rarity and tier you choose is broken down for its materials the moment it drops. Set it in your bag.",
+      "tier": 2,
+      "col": 1,
+      "maxRanks": 1,
+      "prereqs": [
+        {
+          "nodeId": "auto_combat",
+          "ranks": 1
+        }
+      ],
+      "bonus": "auto_breakdown",
+      "value": 1,
+      "image": "/trees/tireless_fist.png",
+      "row": 2,
+      "baseCost": 451,
+      "price": {
+        "base": 156,
+        "mult": 2.8899999999999997
+      },
+      "localImage": "/assets/soul-tree/tireless_fist.7f88870b.webp"
     },
     {
       "id": "bonus_yield_potency",
@@ -1179,6 +1576,11 @@
       "row": 2,
       "baseCost": 451,
       "costStep": 338,
+      "price": {
+        "base": 156,
+        "step": 117,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/tireless_fist.7f88870b.webp"
     },
     {
@@ -1197,6 +1599,11 @@
       "row": 0,
       "baseCost": 16,
       "costStep": 6,
+      "price": {
+        "base": 16,
+        "step": 6,
+        "mult": 1
+      },
       "localImage": "/assets/soul-tree/health_surge.60683144.webp"
     },
     {
@@ -1221,6 +1628,11 @@
       "row": 1,
       "baseCost": 27,
       "costStep": 10,
+      "price": {
+        "base": 16,
+        "step": 6,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/stamina_surge.93d22c5f.webp"
     },
     {
@@ -1245,6 +1657,11 @@
       "row": 1,
       "baseCost": 27,
       "costStep": 10,
+      "price": {
+        "base": 16,
+        "step": 6,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/energy_surge.575ddc60.webp"
     },
     {
@@ -1270,6 +1687,11 @@
       "row": 2,
       "baseCost": 113,
       "costStep": 66,
+      "price": {
+        "base": 39,
+        "step": 23,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/eternal_attack.3fc2a04b.webp"
     },
     {
@@ -1295,6 +1717,11 @@
       "row": 2,
       "baseCost": 113,
       "costStep": 66,
+      "price": {
+        "base": 39,
+        "step": 23,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/eternal_defense.7a5890f1.webp"
     },
     {
@@ -1320,6 +1747,11 @@
       "row": 2,
       "baseCost": 113,
       "costStep": 66,
+      "price": {
+        "base": 39,
+        "step": 23,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/eternal_mental_fortitude.aa701fe3.webp"
     },
     {
@@ -1345,6 +1777,11 @@
       "row": 3,
       "baseCost": 113,
       "costStep": 66,
+      "price": {
+        "base": 39,
+        "step": 23,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/eternal_speed.a9b6ac6f.webp"
     },
     {
@@ -1364,6 +1801,11 @@
       "row": 0,
       "baseCost": 44,
       "costStep": 27,
+      "price": {
+        "base": 26,
+        "step": 16,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/swords_instinct.063986a8.webp"
     },
     {
@@ -1383,6 +1825,11 @@
       "row": 0,
       "baseCost": 44,
       "costStep": 27,
+      "price": {
+        "base": 26,
+        "step": 16,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/spears_instinct.13a76835.webp"
     },
     {
@@ -1402,6 +1849,11 @@
       "row": 0,
       "baseCost": 44,
       "costStep": 27,
+      "price": {
+        "base": 26,
+        "step": 16,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/hammers_instinct.9d0ba9d7.webp"
     },
     {
@@ -1421,6 +1873,11 @@
       "row": 1,
       "baseCost": 44,
       "costStep": 27,
+      "price": {
+        "base": 26,
+        "step": 16,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/axes_instinct.f0ff0b04.webp"
     },
     {
@@ -1440,6 +1897,11 @@
       "row": 1,
       "baseCost": 44,
       "costStep": 27,
+      "price": {
+        "base": 26,
+        "step": 16,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/staffs_instinct.cc6f2a60.webp"
     },
     {
@@ -1459,6 +1921,11 @@
       "row": 1,
       "baseCost": 44,
       "costStep": 27,
+      "price": {
+        "base": 26,
+        "step": 16,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/daggers_instinct.06e75d03.webp"
     },
     {
@@ -1478,6 +1945,11 @@
       "row": 2,
       "baseCost": 44,
       "costStep": 27,
+      "price": {
+        "base": 26,
+        "step": 16,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/fans_instinct.8174bf17.webp"
     },
     {
@@ -1497,6 +1969,11 @@
       "row": 2,
       "baseCost": 44,
       "costStep": 27,
+      "price": {
+        "base": 26,
+        "step": 16,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/shields_instinct.1df40541.webp"
     },
     {
@@ -1516,6 +1993,11 @@
       "row": 2,
       "baseCost": 44,
       "costStep": 27,
+      "price": {
+        "base": 26,
+        "step": 16,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/dual_wielding_instinct.94a95e1b.webp"
     },
     {
@@ -1535,6 +2017,11 @@
       "row": 0,
       "baseCost": 34,
       "costStep": 22,
+      "price": {
+        "base": 20,
+        "step": 13,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/physical_ward.589db4b0.webp"
     },
     {
@@ -1554,6 +2041,11 @@
       "row": 0,
       "baseCost": 34,
       "costStep": 22,
+      "price": {
+        "base": 20,
+        "step": 13,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/fire_ward.63864fa2.webp"
     },
     {
@@ -1573,6 +2065,11 @@
       "row": 0,
       "baseCost": 34,
       "costStep": 22,
+      "price": {
+        "base": 20,
+        "step": 13,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/water_ward.2af9857d.webp"
     },
     {
@@ -1592,6 +2089,11 @@
       "row": 1,
       "baseCost": 34,
       "costStep": 22,
+      "price": {
+        "base": 20,
+        "step": 13,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/wind_ward.dca0da70.webp"
     },
     {
@@ -1611,6 +2113,11 @@
       "row": 1,
       "baseCost": 34,
       "costStep": 22,
+      "price": {
+        "base": 20,
+        "step": 13,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/earth_ward.3653d353.webp"
     },
     {
@@ -1630,6 +2137,11 @@
       "row": 1,
       "baseCost": 34,
       "costStep": 22,
+      "price": {
+        "base": 20,
+        "step": 13,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/metal_ward.4d32ac14.webp"
     },
     {
@@ -1649,6 +2161,11 @@
       "row": 2,
       "baseCost": 34,
       "costStep": 22,
+      "price": {
+        "base": 20,
+        "step": 13,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/lightning_ward.70b6028f.webp"
     },
     {
@@ -1668,6 +2185,11 @@
       "row": 2,
       "baseCost": 34,
       "costStep": 22,
+      "price": {
+        "base": 20,
+        "step": 13,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/mind_ward.00e83352.webp"
     },
     {
@@ -1687,6 +2209,11 @@
       "row": 2,
       "baseCost": 34,
       "costStep": 22,
+      "price": {
+        "base": 20,
+        "step": 13,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/spirit_ward.f2fd6444.webp"
     },
     {
@@ -1706,6 +2233,11 @@
       "row": 3,
       "baseCost": 34,
       "costStep": 22,
+      "price": {
+        "base": 20,
+        "step": 13,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/yin_ward.df059cd8.webp"
     },
     {
@@ -1725,6 +2257,11 @@
       "row": 3,
       "baseCost": 34,
       "costStep": 22,
+      "price": {
+        "base": 20,
+        "step": 13,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/yang_ward.384d6c19.webp"
     },
     {
@@ -1742,6 +2279,11 @@
       "row": 0,
       "baseCost": 32,
       "costStep": 23,
+      "price": {
+        "base": 32,
+        "step": 23,
+        "mult": 1
+      },
       "localImage": "/assets/soul-tree/hoarders_soul.2e8a200c.webp"
     },
     {
@@ -1765,6 +2307,11 @@
       "row": 1,
       "baseCost": 66,
       "costStep": 39,
+      "price": {
+        "base": 39,
+        "step": 23,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/worthy_vessels.4a63ceab.webp"
     },
     {
@@ -1786,6 +2333,10 @@
       "image": "/trees/martial_memory.png",
       "row": 1,
       "baseCost": 199,
+      "price": {
+        "base": 117,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/martial_memory.1cfa7fcc.webp"
     },
     {
@@ -1809,6 +2360,11 @@
       "row": 1,
       "baseCost": 54,
       "costStep": 34,
+      "price": {
+        "base": 32,
+        "step": 20,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/eternal_defense.7a5890f1.webp"
     },
     {
@@ -1830,6 +2386,10 @@
       "image": "/trees/masterwork_bond.png",
       "row": 2,
       "baseCost": 526,
+      "price": {
+        "base": 182,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/masterwork_bond.63d0e6db.webp"
     },
     {
@@ -1847,6 +2407,11 @@
       "row": 0,
       "baseCost": 20,
       "costStep": 8,
+      "price": {
+        "base": 20,
+        "step": 8,
+        "mult": 1
+      },
       "localImage": "/assets/soul-tree/swift_wanderer.e6dcd5ee.webp"
     },
     {
@@ -1870,6 +2435,11 @@
       "row": 1,
       "baseCost": 88,
       "costStep": 55,
+      "price": {
+        "base": 52,
+        "step": 32,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/lucky_wanderer.a973710e.webp"
     },
     {
@@ -1893,6 +2463,11 @@
       "row": 1,
       "baseCost": 88,
       "costStep": 55,
+      "price": {
+        "base": 52,
+        "step": 32,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/wayfarers_instinct.387a1744.webp"
     },
     {
@@ -1916,6 +2491,11 @@
       "row": 1,
       "baseCost": 99,
       "costStep": 66,
+      "price": {
+        "base": 58,
+        "step": 39,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/deep_veins.d62aa47c.webp"
     },
     {
@@ -1939,6 +2519,11 @@
       "row": 2,
       "baseCost": 188,
       "costStep": 133,
+      "price": {
+        "base": 65,
+        "step": 46,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/herbalists_eye.a547bb49.webp"
     },
     {
@@ -1962,6 +2547,11 @@
       "row": 2,
       "baseCost": 188,
       "costStep": 133,
+      "price": {
+        "base": 65,
+        "step": 46,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/miners_eye.c8e71825.webp"
     },
     {
@@ -1986,7 +2576,40 @@
       "row": 2,
       "baseCost": 150,
       "costStep": 84,
+      "price": {
+        "base": 52,
+        "step": 29,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/prospectors_eye.f84ecaf4.webp"
+    },
+    {
+      "id": "bountiful_hands",
+      "tree": "exploration",
+      "branch": "wayfinding",
+      "name": "Bountiful Hands",
+      "description": "+1 daily Active Harvest charge per rank (3 without). Stacks to 3.",
+      "tier": 3,
+      "col": 1,
+      "maxRanks": 3,
+      "prereqs": [
+        {
+          "nodeId": "herbalists_eye",
+          "ranks": 1
+        }
+      ],
+      "bonus": "active_harvest_charges",
+      "value": 1,
+      "image": "/trees/herbalists_eye.png",
+      "row": 3,
+      "baseCost": 481,
+      "costStep": 320,
+      "price": {
+        "base": 98,
+        "step": 65,
+        "mult": 4.912999999999999
+      },
+      "localImage": "/assets/soul-tree/herbalists_eye.a547bb49.webp"
     },
     {
       "id": "swift_wanderer",
@@ -2003,6 +2626,11 @@
       "row": 0,
       "baseCost": 52,
       "costStep": 39,
+      "price": {
+        "base": 52,
+        "step": 39,
+        "mult": 1
+      },
       "localImage": "/assets/soul-tree/swift_wanderer_travel.a6cb9f56.webp"
     },
     {
@@ -2025,6 +2653,10 @@
       "image": "/trees/the_road_between.png",
       "row": 1,
       "baseCost": 486,
+      "price": {
+        "base": 286,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/the_road_between.bff94ec5.webp"
     },
     {
@@ -2048,6 +2680,11 @@
       "row": 1,
       "baseCost": 133,
       "costStep": 88,
+      "price": {
+        "base": 78,
+        "step": 52,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/secret_realm_sense.6a2b98ca.webp"
     },
     {
@@ -2069,6 +2706,10 @@
       "image": "/trees/soul_wandering.png",
       "row": 2,
       "baseCost": 1052,
+      "price": {
+        "base": 364,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/soul_wandering.8669045b.webp"
     },
     {
@@ -2090,6 +2731,10 @@
       "image": "/trees/twin_paths.png",
       "row": 3,
       "baseCost": 1277,
+      "price": {
+        "base": 260,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/twin_paths.113f44b8.webp"
     },
     {
@@ -2112,6 +2757,10 @@
       "image": "/trees/verdant_mistwood_tyrant.png",
       "row": 0,
       "baseCost": 122,
+      "price": {
+        "base": 72,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/verdant_mistwood_tyrant.819954be.webp"
     },
     {
@@ -2128,6 +2777,10 @@
       "image": "/trees/memory_of_stonevein_range.png",
       "row": 0,
       "baseCost": 32,
+      "price": {
+        "base": 32,
+        "mult": 1
+      },
       "localImage": "/assets/soul-tree/memory_of_stonevein_range.258769d8.webp"
     },
     {
@@ -2151,6 +2804,11 @@
       "row": 0,
       "baseCost": 133,
       "costStep": 98,
+      "price": {
+        "base": 78,
+        "step": 58,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/cartographers_soul.61ebf828.webp"
     },
     {
@@ -2173,6 +2831,10 @@
       "image": "/trees/stonevein_range_tyrant.png",
       "row": 1,
       "baseCost": 208,
+      "price": {
+        "base": 72,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/stonevein_range_tyrant.1fc2cac2.webp"
     },
     {
@@ -2195,6 +2857,10 @@
       "image": "/trees/trodden_paths.png",
       "row": 1,
       "baseCost": 78,
+      "price": {
+        "base": 46,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/trodden_paths.62399132.webp"
     },
     {
@@ -2218,6 +2884,11 @@
       "row": 1,
       "baseCost": 263,
       "costStep": 188,
+      "price": {
+        "base": 91,
+        "step": 65,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/hoarders_memory.d93735cf.webp"
     },
     {
@@ -2240,6 +2911,10 @@
       "image": "/trees/goldenfield_steppe_tyrant.png",
       "row": 2,
       "baseCost": 354,
+      "price": {
+        "base": 72,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/goldenfield_steppe_tyrant.0c8928fa.webp"
     },
     {
@@ -2262,6 +2937,10 @@
       "image": "/trees/memory_of_goldenfield_steppe.png",
       "row": 2,
       "baseCost": 150,
+      "price": {
+        "base": 52,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/memory_of_goldenfield_steppe.dd56ddb5.webp"
     },
     {
@@ -2284,6 +2963,10 @@
       "image": "/trees/mistral_coast_tyrant.png",
       "row": 3,
       "baseCost": 354,
+      "price": {
+        "base": 72,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/mistral_coast_tyrant.37e35ee1.webp"
     },
     {
@@ -2306,6 +2989,10 @@
       "image": "/trees/memory_of_mistral_coast.png",
       "row": 3,
       "baseCost": 150,
+      "price": {
+        "base": 52,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/memory_of_mistral_coast.bed5e723.webp"
     },
     {
@@ -2328,6 +3015,10 @@
       "image": "/trees/emberscar_highlands_tyrant.png",
       "row": 4,
       "baseCost": 601,
+      "price": {
+        "base": 72,
+        "mult": 8.352099999999998
+      },
       "localImage": "/assets/soul-tree/emberscar_highlands_tyrant.e525e991.webp"
     },
     {
@@ -2350,6 +3041,10 @@
       "image": "/trees/memory_of_emberscar_highlands.png",
       "row": 4,
       "baseCost": 255,
+      "price": {
+        "base": 52,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/memory_of_emberscar_highlands.80074610.webp"
     },
     {
@@ -2372,6 +3067,10 @@
       "image": "/trees/frostbound_tundra_tyrant.png",
       "row": 5,
       "baseCost": 601,
+      "price": {
+        "base": 72,
+        "mult": 8.352099999999998
+      },
       "localImage": "/assets/soul-tree/frostbound_tundra_tyrant.5b551835.webp"
     },
     {
@@ -2394,6 +3093,10 @@
       "image": "/trees/memory_of_frostbound_tundra.png",
       "row": 5,
       "baseCost": 255,
+      "price": {
+        "base": 52,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/memory_of_frostbound_tundra.9a5a1f17.webp"
     },
     {
@@ -2416,6 +3119,10 @@
       "image": "/trees/stormridge_highlands_tyrant.png",
       "row": 6,
       "baseCost": 1022,
+      "price": {
+        "base": 72,
+        "mult": 14.198569999999997
+      },
       "localImage": "/assets/soul-tree/stormridge_highlands_tyrant.1635abac.webp"
     },
     {
@@ -2438,6 +3145,10 @@
       "image": "/trees/memory_of_stormridge_highlands.png",
       "row": 6,
       "baseCost": 434,
+      "price": {
+        "base": 52,
+        "mult": 8.352099999999998
+      },
       "localImage": "/assets/soul-tree/memory_of_stormridge_highlands.e2ca3643.webp"
     },
     {
@@ -2460,6 +3171,10 @@
       "image": "/trees/shadowmere_fen_tyrant.png",
       "row": 7,
       "baseCost": 1022,
+      "price": {
+        "base": 72,
+        "mult": 14.198569999999997
+      },
       "localImage": "/assets/soul-tree/shadowmere_fen_tyrant.81a48d90.webp"
     },
     {
@@ -2482,6 +3197,10 @@
       "image": "/trees/memory_of_shadowmere_fen.png",
       "row": 7,
       "baseCost": 434,
+      "price": {
+        "base": 52,
+        "mult": 8.352099999999998
+      },
       "localImage": "/assets/soul-tree/memory_of_shadowmere_fen.b37ab6c8.webp"
     },
     {
@@ -2504,6 +3223,10 @@
       "image": "/trees/chaotic_wastelands_tyrant.png",
       "row": 8,
       "baseCost": 1738,
+      "price": {
+        "base": 72,
+        "mult": 24.137568999999992
+      },
       "localImage": "/assets/soul-tree/chaotic_wastelands_tyrant.36111a77.webp"
     },
     {
@@ -2526,6 +3249,10 @@
       "image": "/trees/memory_of_chaotic_wastelands.png",
       "row": 8,
       "baseCost": 738,
+      "price": {
+        "base": 52,
+        "mult": 14.198569999999997
+      },
       "localImage": "/assets/soul-tree/memory_of_chaotic_wastelands.4ae5a584.webp"
     },
     {
@@ -2548,6 +3275,10 @@
       "image": "/trees/sunken_rifts_tyrant.png",
       "row": 9,
       "baseCost": 1738,
+      "price": {
+        "base": 72,
+        "mult": 24.137568999999992
+      },
       "localImage": "/assets/soul-tree/sunken_rifts_tyrant.2f296a42.webp"
     },
     {
@@ -2570,6 +3301,10 @@
       "image": "/trees/memory_of_sunken_rifts.png",
       "row": 9,
       "baseCost": 738,
+      "price": {
+        "base": 52,
+        "mult": 14.198569999999997
+      },
       "localImage": "/assets/soul-tree/memory_of_sunken_rifts.1fc63925.webp"
     },
     {
@@ -2587,6 +3322,11 @@
       "row": 0,
       "baseCost": 26,
       "costStep": 20,
+      "price": {
+        "base": 26,
+        "step": 20,
+        "mult": 1
+      },
       "localImage": "/assets/soul-tree/forge_memory.21ebbc88.webp"
     },
     {
@@ -2610,6 +3350,11 @@
       "row": 1,
       "baseCost": 34,
       "costStep": 14,
+      "price": {
+        "base": 20,
+        "step": 8,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/deft_artisan.1f8747d3.webp"
     },
     {
@@ -2632,6 +3377,10 @@
       "image": "/trees/frugal_forge.png",
       "row": 1,
       "baseCost": 99,
+      "price": {
+        "base": 58,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/frugal_forge.b0ed0f5d.webp"
     },
     {
@@ -2655,6 +3404,11 @@
       "row": 1,
       "baseCost": 88,
       "costStep": 67,
+      "price": {
+        "base": 52,
+        "step": 39,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/guild_standing.d3f0f654.webp"
     },
     {
@@ -2662,7 +3416,7 @@
       "tree": "crafting",
       "branch": "workshop",
       "name": "Artisan's Eye",
-      "description": "+5% chance of an insight per experiment cycle, per rank. Stacks to 4 (15% → 35%).",
+      "description": "+5% Knowledge from every experiment cycle, per rank. Stacks to 4 (+20%).",
       "tier": 2,
       "col": 0,
       "maxRanks": 4,
@@ -2672,12 +3426,17 @@
           "ranks": 1
         }
       ],
-      "bonus": "craft_insight_pct",
+      "bonus": "knowledge_gain_pct",
       "value": 5,
       "image": "/trees/artisans_eye.png",
       "row": 2,
       "baseCost": 168,
       "costStep": 92,
+      "price": {
+        "base": 58,
+        "step": 32,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/artisans_eye.2ba022b5.webp"
     },
     {
@@ -2700,6 +3459,10 @@
       "image": "/trees/frugal_forge_uncommon.png",
       "row": 2,
       "baseCost": 208,
+      "price": {
+        "base": 72,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/frugal_forge_uncommon.fe6d46f3.webp"
     },
     {
@@ -2723,6 +3486,11 @@
       "row": 2,
       "baseCost": 150,
       "costStep": 75,
+      "price": {
+        "base": 52,
+        "step": 26,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/misers_touch.88999278.webp"
     },
     {
@@ -2730,7 +3498,7 @@
       "tree": "crafting",
       "branch": "workshop",
       "name": "Patient Hands",
-      "description": "5% chance per rank that an experiment's insight counts twice.",
+      "description": "5% chance per rank that an experiment cycle teaches twice the Knowledge.",
       "tier": 3,
       "col": 0,
       "maxRanks": 3,
@@ -2746,6 +3514,11 @@
       "row": 3,
       "baseCost": 447,
       "costStep": 319,
+      "price": {
+        "base": 91,
+        "step": 65,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/patient_hands.97985139.webp"
     },
     {
@@ -2768,6 +3541,10 @@
       "image": "/trees/frugal_forge_rare.png",
       "row": 3,
       "baseCost": 354,
+      "price": {
+        "base": 72,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/frugal_forge_rare.4c0d7f2a.webp"
     },
     {
@@ -2790,6 +3567,10 @@
       "image": "/trees/frugal_forge_epic.png",
       "row": 4,
       "baseCost": 601,
+      "price": {
+        "base": 72,
+        "mult": 8.352099999999998
+      },
       "localImage": "/assets/soul-tree/frugal_forge_epic.dc387bdb.webp"
     },
     {
@@ -2812,6 +3593,10 @@
       "image": "/trees/frugal_forge_legendary.png",
       "row": 5,
       "baseCost": 1022,
+      "price": {
+        "base": 72,
+        "mult": 14.198569999999997
+      },
       "localImage": "/assets/soul-tree/frugal_forge_legendary.6316a3d2.webp"
     },
     {
@@ -2834,6 +3619,10 @@
       "image": "/trees/frugal_forge_mythic.png",
       "row": 6,
       "baseCost": 1738,
+      "price": {
+        "base": 72,
+        "mult": 24.137568999999992
+      },
       "localImage": "/assets/soul-tree/frugal_forge_mythic.c3e7702d.webp"
     },
     {
@@ -2841,7 +3630,7 @@
       "tree": "crafting",
       "branch": "mastery",
       "name": "Practiced Hands",
-      "description": "Begin one mastery rank higher (if you reached it). Stacks to 5.",
+      "description": "Keep up to 20 crafting levels in each profession through rebirth, per rank. Stacks to 5 (all 100).",
       "tier": 0,
       "col": 1,
       "maxRanks": 5,
@@ -2851,6 +3640,11 @@
       "row": 0,
       "baseCost": 32,
       "costStep": 26,
+      "price": {
+        "base": 32,
+        "step": 26,
+        "mult": 1
+      },
       "localImage": "/assets/soul-tree/practiced_hands.75ead3d4.webp"
     },
     {
@@ -2858,7 +3652,7 @@
       "tree": "crafting",
       "branch": "mastery",
       "name": "Steady Hands",
-      "description": "+3% success on any craft below your mastery, per rank.",
+      "description": "+3% success on any craft below the highest tier your level opens, per rank.",
       "tier": 1,
       "col": 0,
       "maxRanks": 5,
@@ -2874,6 +3668,11 @@
       "row": 1,
       "baseCost": 122,
       "costStep": 89,
+      "price": {
+        "base": 72,
+        "step": 52,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/steady_hands.6379009b.webp"
     },
     {
@@ -2896,6 +3695,10 @@
       "image": "/trees/scribes_diligence.png",
       "row": 1,
       "baseCost": 265,
+      "price": {
+        "base": 156,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/scribes_diligence.0193b83a.webp"
     },
     {
@@ -2919,6 +3722,11 @@
       "row": 1,
       "baseCost": 354,
       "costStep": 1220,
+      "price": {
+        "base": 208,
+        "step": 718,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/polymath_soul.7fedbb40.webp"
     },
     {
@@ -2942,6 +3750,11 @@
       "row": 2,
       "baseCost": 225,
       "costStep": 151,
+      "price": {
+        "base": 78,
+        "step": 52,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/steady_fire.a987fd05.webp"
     },
     {
@@ -2965,6 +3778,11 @@
       "row": 2,
       "baseCost": 225,
       "costStep": 151,
+      "price": {
+        "base": 78,
+        "step": 52,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/charged_ink.2cbdb439.webp"
     },
     {
@@ -2988,6 +3806,11 @@
       "row": 2,
       "baseCost": 564,
       "costStep": 450,
+      "price": {
+        "base": 195,
+        "step": 156,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/masterwork_instinct.8f3ab64a.webp"
     },
     {
@@ -3011,6 +3834,11 @@
       "row": 3,
       "baseCost": 575,
       "costStep": 383,
+      "price": {
+        "base": 117,
+        "step": 78,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/divine_influence_refining.10f70766.webp"
     },
     {
@@ -3034,6 +3862,11 @@
       "row": 3,
       "baseCost": 575,
       "costStep": 383,
+      "price": {
+        "base": 117,
+        "step": 78,
+        "mult": 4.912999999999999
+      },
       "localImage": "/assets/soul-tree/divine_influence_tailoring.394e9f29.webp"
     },
     {
@@ -3041,7 +3874,7 @@
       "tree": "crafting",
       "branch": "memory",
       "name": "Ashes of the Forge",
-      "description": "Begin each life with 2 crafting mastery levels in your kept professions, per rank.",
+      "description": "Begin each life at the crafting level that opens tier 2 in every profession, per rank (tier 10 at five ranks).",
       "tier": 0,
       "col": 1,
       "maxRanks": 5,
@@ -3051,6 +3884,11 @@
       "row": 0,
       "baseCost": 117,
       "costStep": 91,
+      "price": {
+        "base": 117,
+        "step": 91,
+        "mult": 1
+      },
       "localImage": "/assets/soul-tree/ashes_of_the_forge.6ce30a61.webp"
     },
     {
@@ -3074,6 +3912,11 @@
       "row": 1,
       "baseCost": 221,
       "costStep": 177,
+      "price": {
+        "base": 130,
+        "step": 104,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/concoction_memory.a20ebf5c.webp"
     },
     {
@@ -3097,6 +3940,11 @@
       "row": 1,
       "baseCost": 177,
       "costStep": 132,
+      "price": {
+        "base": 104,
+        "step": 78,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/diagram_recall.bc7408d9.webp"
     },
     {
@@ -3120,6 +3968,11 @@
       "row": 2,
       "baseCost": 376,
       "costStep": 300,
+      "price": {
+        "base": 130,
+        "step": 104,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/pill_furnace_memory.1917c833.webp"
     },
     {
@@ -3143,6 +3996,11 @@
       "row": 2,
       "baseCost": 225,
       "costStep": 151,
+      "price": {
+        "base": 78,
+        "step": 52,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/array_endurance.84faacb7.webp"
     },
     {
@@ -3167,6 +4025,11 @@
       "row": 3,
       "baseCost": 221,
       "costStep": 177,
+      "price": {
+        "base": 130,
+        "step": 104,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/blueprint_memory.cfd94279.webp"
     },
     {
@@ -3191,6 +4054,11 @@
       "row": 3,
       "baseCost": 221,
       "costStep": 177,
+      "price": {
+        "base": 130,
+        "step": 104,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/loom_memory.226c8f54.webp"
     },
     {
@@ -3215,7 +4083,207 @@
       "row": 3,
       "baseCost": 221,
       "costStep": 177,
+      "price": {
+        "base": 130,
+        "step": 104,
+        "mult": 1.7
+      },
       "localImage": "/assets/soul-tree/talisman_pattern_recall.cb3784fd.webp"
+    },
+    {
+      "id": "phase_steady_rhythm",
+      "tree": "crafting",
+      "branch": "phases",
+      "name": "Steady Rhythm",
+      "description": "-4% pre-processing time in every profession, per rank. Stacks to 5 (-20%).",
+      "tier": 0,
+      "col": 1,
+      "maxRanks": 5,
+      "bonus": "craft_perk",
+      "value": 4,
+      "aspect": "prep_time_pct",
+      "image": "/trees/deft_artisan.png",
+      "row": 0,
+      "baseCost": 20,
+      "costStep": 10,
+      "price": {
+        "base": 20,
+        "step": 10,
+        "mult": 1
+      },
+      "localImage": "/assets/soul-tree/deft_artisan.1f8747d3.webp"
+    },
+    {
+      "id": "phase_nothing_wasted",
+      "tree": "crafting",
+      "branch": "phases",
+      "name": "Nothing Wasted",
+      "description": "+2% chance a pre-processing batch hands back an input, in every profession, per rank.",
+      "tier": 1,
+      "col": 0,
+      "maxRanks": 5,
+      "prereqs": [
+        {
+          "nodeId": "phase_steady_rhythm",
+          "ranks": 1
+        }
+      ],
+      "bonus": "craft_perk",
+      "value": 2,
+      "aspect": "prep_return_pct",
+      "image": "/trees/frugal_forge.png",
+      "row": 1,
+      "baseCost": 66,
+      "costStep": 34,
+      "price": {
+        "base": 39,
+        "step": 20,
+        "mult": 1.7
+      },
+      "localImage": "/assets/soul-tree/frugal_forge.b0ed0f5d.webp"
+    },
+    {
+      "id": "phase_lessons_in_ash",
+      "tree": "crafting",
+      "branch": "phases",
+      "name": "Lessons in Ash",
+      "description": "A failed craft teaches 5% more in every profession, per rank.",
+      "tier": 1,
+      "col": 1,
+      "maxRanks": 5,
+      "prereqs": [
+        {
+          "nodeId": "phase_steady_rhythm",
+          "ranks": 1
+        }
+      ],
+      "bonus": "craft_perk",
+      "value": 5,
+      "aspect": "fail_learning_pct",
+      "image": "/trees/patient_hands.png",
+      "row": 1,
+      "baseCost": 66,
+      "costStep": 34,
+      "price": {
+        "base": 39,
+        "step": 20,
+        "mult": 1.7
+      },
+      "localImage": "/assets/soul-tree/patient_hands.97985139.webp"
+    },
+    {
+      "id": "phase_finishers_calm",
+      "tree": "crafting",
+      "branch": "phases",
+      "name": "Finisher's Calm",
+      "description": "+1% to your finishing touches per rank: honing success for smiths and tailors, folding efficiency for scribes, modification success for array masters, bath strength for alchemists.",
+      "tier": 1,
+      "col": 2,
+      "maxRanks": 5,
+      "prereqs": [
+        {
+          "nodeId": "phase_steady_rhythm",
+          "ranks": 1
+        }
+      ],
+      "bonus": "craft_finish_pct",
+      "value": 1,
+      "image": "/trees/masterwork_instinct.png",
+      "row": 1,
+      "baseCost": 78,
+      "costStep": 44,
+      "price": {
+        "base": 46,
+        "step": 26,
+        "mult": 1.7
+      },
+      "localImage": "/assets/soul-tree/masterwork_instinct.8f3ab64a.webp"
+    },
+    {
+      "id": "phase_clean_grade",
+      "tree": "crafting",
+      "branch": "phases",
+      "name": "Clean Grade",
+      "description": "+2% chance a pre-processed batch comes out a grade finer, in every profession, per rank.",
+      "tier": 2,
+      "col": 0,
+      "maxRanks": 3,
+      "prereqs": [
+        {
+          "nodeId": "phase_nothing_wasted",
+          "ranks": 1
+        }
+      ],
+      "bonus": "craft_perk",
+      "value": 2,
+      "aspect": "prep_grade_up_pct",
+      "image": "/trees/artisans_eye.png",
+      "row": 2,
+      "baseCost": 188,
+      "costStep": 113,
+      "price": {
+        "base": 65,
+        "step": 39,
+        "mult": 2.8899999999999997
+      },
+      "localImage": "/assets/soul-tree/artisans_eye.2ba022b5.webp"
+    },
+    {
+      "id": "phase_sure_hands",
+      "tree": "crafting",
+      "branch": "phases",
+      "name": "Sure Hands",
+      "description": "+1% craft success in every profession, per rank.",
+      "tier": 2,
+      "col": 1,
+      "maxRanks": 5,
+      "prereqs": [
+        {
+          "nodeId": "phase_lessons_in_ash",
+          "ranks": 1
+        }
+      ],
+      "bonus": "craft_perk",
+      "value": 1,
+      "aspect": "craft_success_pct",
+      "image": "/trees/steady_hands.png",
+      "row": 2,
+      "baseCost": 168,
+      "costStep": 92,
+      "price": {
+        "base": 58,
+        "step": 32,
+        "mult": 2.8899999999999997
+      },
+      "localImage": "/assets/soul-tree/steady_hands.6379009b.webp"
+    },
+    {
+      "id": "phase_last_touch",
+      "tree": "crafting",
+      "branch": "phases",
+      "name": "The Last Touch",
+      "description": "A further +2% to your finishing touches per rank (as Finisher's Calm).",
+      "tier": 2,
+      "col": 2,
+      "maxRanks": 3,
+      "prereqs": [
+        {
+          "nodeId": "phase_finishers_calm",
+          "ranks": 1
+        }
+      ],
+      "bonus": "craft_finish_pct",
+      "value": 2,
+      "image": "/trees/divine_influence_refining.png",
+      "row": 2,
+      "baseCost": 225,
+      "costStep": 151,
+      "price": {
+        "base": 78,
+        "step": 52,
+        "mult": 2.8899999999999997
+      },
+      "localImage": "/assets/soul-tree/divine_influence_refining.10f70766.webp"
     },
     {
       "id": "qi_gen_eternal",
@@ -3242,6 +4310,11 @@
       "row": 2,
       "baseCost": 225,
       "costStep": 113,
+      "price": {
+        "base": 78,
+        "step": 39,
+        "mult": 2.8899999999999997
+      },
       "localImage": "/assets/soul-tree/eternal_spring.f8f49d22.webp"
     }
   ]
